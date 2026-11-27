@@ -2,6 +2,7 @@
   {
     "id": 201,
     "titulo": "Semana Santa de Cuenca 2026",
+    "grupo": "cultura-y-tradicion",
     "tema": "Spots publicitarios",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/semana-santa-portada.png",
@@ -10,22 +11,27 @@
   {
     "id": 202,
     "titulo": "Anuncio Nissan Terrano II",
+    "grupo": "marcas-e-instituciones",
     "tema": "Spots publicitarios",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/nissan-terrano.webp",
-    "url": "https://youtu.be/SMz80edp1T0"
+    "url": "https://youtu.be/SMz80edp1T0",
+    "orden": 1
   },
   {
     "id": 203,
     "titulo": "Lavamelotú - Vídeo 1",
+    "grupo": "marcas-e-instituciones",
     "tema": "Spots publicitarios",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/lavamelotu-1.png",
-    "url": "https://www.youtube.com/shorts/PZXqIJmE3qk"
+    "url": "https://www.youtube.com/shorts/PZXqIJmE3qk",
+    "orden": 2
   },
   {
     "id": 204,
     "titulo": "Paellas Universitarias 2026",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/paellas-2026.png",
@@ -34,6 +40,7 @@
   {
     "id": 205,
     "titulo": "Manchamar Festival 2026 - Videomontaje",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/manchamar-portada.jfif",
@@ -42,6 +49,7 @@
   {
     "id": 208,
     "titulo": "Cena Graduación Pepas 2025/26",
+    "grupo": "graduaciones",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/cena-graduacion.png",
@@ -50,9 +58,25 @@
   {
     "id": 209,
     "titulo": "Patanegra F.S - Spot oficial 2026-27",
+    "grupo": "deporte",
     "tema": "Clubes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/videos/patanegra-fs.png",
     "url": "https://www.youtube.com/shorts/Y-sPPsDrlRs"
+  },
+  {
+    "id": 210,
+    "titulo": "FinAgent Hackathon Sherpas",
+    "grupo": "obra-propia",
+    "tema": "Eventos",
+    "ciudad": "Cuenca",
+    "imagen": "/uploads/videos/finagent-hackathon.png",
+    "url": "https://www.youtube.com/watch?v=0QUjZHNdYcQ"
+  },
+  {
+    "id": 211,
+    "titulo": "Documental de concienciación sobre la diabetes para la Policía Local de Cuenca",
+    "grupo": "marcas-e-instituciones",
+    "ciudad": "Cuenca"
   }
 ]

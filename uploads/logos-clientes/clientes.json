@@ -1,10 +1,15 @@
 [
-  { "name": "Festival de Letanías", "logo": "letanias.png", "url": "https://www.instagram.com/letanias_fest/" },
-  { "name": "Paellas Universitarias de Cuenca", "logo": "paellas.png", "url": "https://www.instagram.com/paellasuniversitariascuenca/" },
-  { "name": "Palapa", "logo": "palapa.png", "url": "https://www.instagram.com/lapalapa.cuenca/" },
-  { "name": "Magico Man", "logo": "magicoman.jpg", "url": "https://www.youtube.com/@magicoman9" },
-  { "name": "Mala Producciones", "logo": "mala.png", "url": "https://www.instagram.com/mala.events/" },
-  { "name": "Hackeo Productions", "logo": "hackeo.jpg", "url": "https://hackeo.es/" },
-  { "name": "Manchamar", "logo": "manchamar.jpg", "url": "https://www.instagram.com/mancha.mar/" },
-  { "name": "U.B. Conquense", "logo": "ub-conquense.png", "url": "https://www.ubconquense.es/" }
+  {"name": "Festival de Letanías", "logo": "letanias.png", "url": "https://www.instagram.com/letanias_fest/", "grupo": "fiestas-y-noche"},
+  {"name": "Paellas Universitarias de Cuenca", "logo": "paellas.png", "url": "https://www.instagram.com/paellasuniversitariascuenca/", "grupo": "fiestas-y-noche"},
+  {"name": "Palapa", "logo": "palapa.png", "url": "https://www.instagram.com/lapalapa.cuenca/", "grupo": "fiestas-y-noche"},
+  {"name": "Magico Man", "logo": "magicoman.jpg", "url": "https://www.youtube.com/@magicoman9"},
+  {"name": "Mala Producciones", "logo": "mala.png", "url": "https://www.instagram.com/mala.events/", "grupo": "fiestas-y-noche"},
+  {"name": "Hackeo Productions", "logo": "hackeo.jpg", "url": "https://hackeo.es/", "grupo": "fiestas-y-noche"},
+  {"name": "Manchamar", "logo": "manchamar.jpg", "url": "https://www.instagram.com/mancha.mar/", "grupo": "fiestas-y-noche"},
+  {"name": "U.B. Conquense", "logo": "ub-conquense.png", "url": "https://www.ubconquense.es/", "grupo": "deporte"},
+  {"name": "OpenAI", "logo": "openai.png", "url": "https://openai.com/", "grupo": "eventos-corporativos"},
+  {"name": "Colegio Mayor Ausiàs March", "logo": "ausias-march.png", "url": "https://www.cm-ausiasmarch.com/", "grupo": "eventos-corporativos"},
+  {"name": "Sigma Data Club", "logo": "sigma-data-club.png", "url": "https://sigma-data-club.github.io/website/", "grupo": "eventos-corporativos"},
+  {"name": "Universitat Politècnica de València", "logo": "upv.png", "url": "https://www.upv.es/", "grupo": "eventos-corporativos"},
+  {"name": "Committee Valencia", "logo": "committee.png", "url": "https://committee.es/", "grupo": "fiestas-y-noche"}
 ]

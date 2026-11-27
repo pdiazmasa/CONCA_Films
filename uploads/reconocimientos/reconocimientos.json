@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "premio": "Primer puesto",
+    "titulo": "Pablo Serrano Morcillo: ganador del concurso de fotografía del Festival de Otoño de Cuenca",
+    "organizador": "Festival de Otoño de Cuenca",
+    "ano": 2026,
+    "categoria": "Fotografía",
+    "imagen": "/uploads/concursos/fotografia_otoño.jpeg",
+    "pieza": null,
+    "enlace": "https://www.instagram.com/p/DfU_1YnDRTA/"
+  },
+  {
+    "id": 2,
+    "premio": "Primer puesto",
+    "titulo": "Mejor vídeo del FinAgent Hackathon Sherpas x Sigma",
+    "organizador": "Sherpas x Sigma Data Club",
+    "ano": 2026,
+    "categoria": "Vídeo",
+    "imagen": "/uploads/videos/finagent-hackathon.png",
+    "pieza": {
+      "formato": "video",
+      "id": 210
+    },
+    "enlace": null
+  }
+]

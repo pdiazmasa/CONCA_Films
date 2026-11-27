@@ -2,6 +2,7 @@
   {
     "id": 101,
     "titulo": "Paellas Universitarias 2026",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/10-fotos-paellas-universitarias-2026/P1233408.jpg",
@@ -18,6 +19,7 @@
   {
     "id": 102,
     "titulo": "Semana Santa 2026",
+    "grupo": "cultura-y-tradicion",
     "tema": "Tradición",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/13-fotos-semana-santa-2026/DSC00587.jpg",
@@ -36,6 +38,7 @@
   {
     "id": 103,
     "titulo": "Fiesta Palapa x MALA",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/12-fotos-palapa-mala/DSC08412-2.jpg",
@@ -51,6 +54,7 @@
   {
     "id": 104,
     "titulo": "Concurso Nacional de Saltos 2025",
+    "grupo": "deporte",
     "tema": "Deportes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/5-fotos-concurso-nacional-saltos-2025/31082025-P1088992.jpg",
@@ -66,6 +70,7 @@
   {
     "id": 105,
     "titulo": "Baja TT Cuenca 2025",
+    "grupo": "deporte",
     "tema": "Deportes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/7-fotos-baja-tt-cuenca-2025/P1099493.jpg",
@@ -79,6 +84,7 @@
   {
     "id": 106,
     "titulo": "Baja TT Cuenca 2026",
+    "grupo": "deporte",
     "tema": "Deportes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/8-fotos-baja-tt-cuenca-2026/DSC04527.jpg",
@@ -94,6 +100,7 @@
   {
     "id": 107,
     "titulo": "Fiesta Graduaciones 2026",
+    "grupo": "graduaciones",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/9-fotos-fiesta-graduaciones-2026/DSC06650.jpg",
@@ -109,6 +116,7 @@
   {
     "id": 108,
     "titulo": "Cena de Graduación Sagrada Familia 2026",
+    "grupo": "graduaciones",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/11-fotos-graduaciones-sagrada-familia-2026/DSC06067.jpg",
@@ -127,6 +135,7 @@
   {
     "id": 110,
     "titulo": "Conquense-Jaen 2026",
+    "grupo": "deporte",
     "tema": "Deportes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/17-fotos-conquense-jaen-2026/a4379e1d1d0133150a9c2e5c0a029411.jpg",
@@ -142,6 +151,7 @@
   {
     "id": 111,
     "titulo": "Conquense-Elche 2026",
+    "grupo": "deporte",
     "tema": "Deportes",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/18-fotos-conquense-elche-2026/IMG-154 - @serrano.photo_.jpg",
@@ -157,6 +167,7 @@
   {
     "id": 109,
     "titulo": "Comida en Torrejoncillo",
+    "grupo": "obra-propia",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/16-fotos-comida-torrejoncillo/A99A7696.jpg",
@@ -172,6 +183,7 @@
   {
     "id": 112,
     "titulo": "Sesión V1OLENTZ",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/19-V1OLENTZ/A99A5371.jpg",
@@ -186,6 +198,7 @@
   {
     "id": 113,
     "titulo": "Sesión JWLDJ",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/20-JWLDJ-_marcos_.17/A99A6137.jpg",
@@ -201,6 +214,7 @@
   {
     "id": 114,
     "titulo": "Sesión JALB3R",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/21-JALB3R/A99A5250.jpg",
@@ -216,6 +230,7 @@
   {
     "id": 115,
     "titulo": "Sesión DJ Marat",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/22-DJ_Marat/IMG_6022.jpg",
@@ -232,6 +247,7 @@
   {
     "id": 116,
     "titulo": "Sesión DJ Kylez",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/23-DJ_Kylez/IMG_5868.jpg",
@@ -249,6 +265,7 @@
   {
     "id": 117,
     "titulo": "Sesión DJ Nico García",
+    "grupo": "fiestas-y-noche",
     "tema": "Eventos",
     "ciudad": "Cuenca",
     "imagen": "/uploads/fotos/24-DJ_Nico_Garcia/IMG_6562.jpg",
@@ -261,5 +278,135 @@
       "/uploads/fotos/24-DJ_Nico_Garcia/IMG_6464.jpg",
       "/uploads/fotos/24-DJ_Nico_Garcia/IMG_6562.jpg"
     ]
+  },
+  {
+    "id": 119,
+    "titulo": "U.B. Conquense",
+    "grupo": "deporte",
+    "ciudad": "Cuenca",
+    "imagen": "/uploads/fotos/26-UB_Conquense/IMG-59 - @serrano.photo_.jpg",
+    "imagenes": [
+      "/uploads/fotos/26-UB_Conquense/IMG-59 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-129 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-136 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-172 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-25 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-28 - @serrano.photo_.jpg",
+      "/uploads/fotos/26-UB_Conquense/IMG-34 - @serrano.photo_.jpg"
+    ]
+  },
+  {
+    "id": 120,
+    "titulo": "OpenAI Networking Event",
+    "grupo": "eventos-corporativos",
+    "ciudad": "Valencia",
+    "imagen": "/uploads/fotos/27-OpenAI_Networking_Event/PANA5835.jpg",
+    "imagenes": [
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA5835.jpg",
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA5851.jpg",
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA5756.jpg",
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA5764.jpg",
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA5970.jpg",
+      "/uploads/fotos/27-OpenAI_Networking_Event/PANA6004.jpg"
+    ]
+  },
+  {
+    "id": 121,
+    "titulo": "Debate Político Colegio Mayor Ausiàs March",
+    "grupo": "eventos-corporativos",
+    "ciudad": "Valencia",
+    "imagen": "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/todos_01.jpg",
+    "imagenes": [
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/todos_01.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/pp_19.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/andrey_05.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/director_04.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/general_01.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/general_03.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/psoe_09.jpg",
+      "/uploads/fotos/28-Debate_colegio_mayor_ausias_march/vox_04.jpg"
+    ]
+  },
+  {
+    "id": 122,
+    "titulo": "ValenciaHack",
+    "grupo": "eventos-corporativos",
+    "ciudad": "Valencia",
+    "imagen": "/uploads/fotos/29-ValenciaHack/DSC04434.jpg",
+    "imagenes": [
+      "/uploads/fotos/29-ValenciaHack/DSC04434.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04417.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04455.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04457.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04554.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04569.jpg",
+      "/uploads/fotos/29-ValenciaHack/DSC04665.jpg"
+    ]
+  },
+  {
+    "id": 123,
+    "titulo": "Fotografía de coches",
+    "grupo": "obra-propia",
+    "ciudad": "Cuenca",
+    "imagen": "/uploads/fotos/fotos-coches/DSC01337.jpg",
+    "imagenes": [
+      "/uploads/fotos/fotos-coches/DSC01337.jpg",
+      "/uploads/fotos/fotos-coches/DSC01348.jpg",
+      "/uploads/fotos/fotos-coches/DSC02867 (2026-04-21T21_17_47.941).jpg",
+      "/uploads/fotos/fotos-coches/DSC02977.JPG",
+      "/uploads/fotos/fotos-coches/IMG_2208.JPG",
+      "/uploads/fotos/fotos-coches/IMG_2211.JPG"
+    ]
+  },
+  {
+    "id": 124,
+    "titulo": "Fotografía de motos",
+    "grupo": "deporte",
+    "ciudad": "Cuenca",
+    "imagen": "/uploads/fotos/fotos-moto/DSC07551-2.jpg",
+    "imagenes": [
+      "/uploads/fotos/fotos-moto/DSC07551-2.jpg",
+      "/uploads/fotos/fotos-moto/DSC07553-2.jpg",
+      "/uploads/fotos/fotos-moto/DSC07577-2.jpg",
+      "/uploads/fotos/fotos-moto/DSC07584-4.jpg",
+      "/uploads/fotos/fotos-moto/DSC07597.jpg",
+      "/uploads/fotos/fotos-moto/DSC07598.jpg"
+    ]
+  },
+  {
+    "id": 125,
+    "titulo": "Concurso Nacional de Saltos de Caballo 2026",
+    "grupo": "deporte",
+    "ciudad": "Cuenca"
+  },
+  {
+    "id": 126,
+    "titulo": "Eclipse",
+    "grupo": "obra-propia",
+    "ciudad": "Cuenca"
+  },
+  {
+    "id": 127,
+    "titulo": "Estrellas",
+    "grupo": "obra-propia",
+    "ciudad": "Cuenca"
+  },
+  {
+    "id": 128,
+    "titulo": "Otoño en Cuenca (dron)",
+    "grupo": "obra-propia",
+    "ciudad": "Cuenca"
+  },
+  {
+    "id": 131,
+    "titulo": "Artística en Valencia",
+    "grupo": "obra-propia",
+    "ciudad": "Valencia"
+  },
+  {
+    "id": 133,
+    "titulo": "Polo de Nuit x Committee",
+    "grupo": "fiestas-y-noche",
+    "ciudad": "Valencia"
   }
 ]
