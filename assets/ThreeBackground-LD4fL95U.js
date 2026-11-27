@@ -1,4 +1,4 @@
-import{r as Ws,j as bo}from"./index-wf_LJG1h.js";/**
+import{r as Ws,j as bo}from"./index-CGsAfvEz.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
